@@ -2,9 +2,11 @@
   "name": "deso-frontend",
   "version": "0.0.0",
   "scripts": {
+    "guard": "node scripts/git-guard.mjs",
+    "guard:install": "node scripts/git-guard.mjs install",
     "ng": "ng",
-    "start": "ng serve",
-    "build": "ng build",
+    "start": "node init && ng serve",
+    "build": "node init && ng build",
     "generate": "ng generate",
     "test": "ng test",
     "lint": "ng lint --fix",
